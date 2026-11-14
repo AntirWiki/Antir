@@ -8,6 +8,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |
+> | **Pronouns** | He/ |
 > | **Domains** | https://2e.aonprd.com/Domains.aspx |
 > | **Region** | ? |
 > | **Pantheon** | ? |

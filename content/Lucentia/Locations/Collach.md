@@ -22,10 +22,10 @@ The town is named after its guardian, a great nature spirit that takes the form 
 
 **The Hunter's Lodge**, a gathering place for those who hunt in the woods around the town.
 
-**The Refuge**, a small place of worship dedicated to the forest god [[Soln]]. %%Tended to by **Warden Alaran**%%
+**The Refuge**, a small place of worship dedicated to the forest god [[Soln]]. %%Tended to by **Brother Alaren**%%
 %%
 # People
-- **Warden Alaran** is a preacher of [[Lucentian Pantheon#**Soln**|Soln]] and caretaker of **The Refuge**. He has been deaf and mute since birth, a condition that is seen as a mark of Soln's blessing. The priest offers guidance to the people of the town, and occasionally assists in hunts.
+- **Brother Alaren** is a preacher of [[Lucentian Pantheon#**Soln**|Soln]] and caretaker of **The Refuge**. He has been deaf and mute since birth, a condition that is seen as a mark of Soln's blessing. The priest offers guidance to the people of the town, and occasionally assists in hunts.
 %%
 # History
 **953 BR:** [[Tooth and Claw]] visited Collach during their investigation of [[General Tanner]]. There they met [[Wisdom Sawyer]] and learned that the town's guardian spirit had been corrupted. 

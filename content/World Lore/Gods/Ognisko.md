@@ -8,6 +8,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | Firemaster |
+> | **Pronouns** | They/Them |
 > | **Domains** | Creation, Fire, Luck |
 > | **Region** | [[Antir]] |
 > | **Symbol** | ? |

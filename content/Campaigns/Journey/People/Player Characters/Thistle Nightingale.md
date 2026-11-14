@@ -27,6 +27,7 @@ aliases:
 > | [[Willow Beaumont]] | Acquaintance |
 > | [[Kirturok Stonehoof]] | Friend |
 > | [[Otto Von Geist]] | Friend |
+> | [[Faeleth Nightsong]] | Companion |
 > %%
 > | [[Kuruk]] | Father |
 > | [[Yarrow Nightingale]] (Deceased) | Mother |

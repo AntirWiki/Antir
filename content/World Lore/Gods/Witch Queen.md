@@ -9,6 +9,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | The First Witch |
+> | **Pronouns** | She/Her |
 > | **Domains** | Change, Nature, Nightmares |
 > | **Region** | [[Antir]] |
 > | **Symbol** | ? |

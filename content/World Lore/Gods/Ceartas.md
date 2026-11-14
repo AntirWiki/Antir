@@ -9,6 +9,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |
+> | **Pronouns** | He/Him |
 > | **Domains** | Duty, Protection, Zeal |
 > | **Region** | [[Lucentia]] |
 > | **Pantheon** | [[Lucentian Pantheon]] |

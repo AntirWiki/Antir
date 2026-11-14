@@ -9,6 +9,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |
+> | **Pronouns** | He/Him |
 > | **Domains** | Healing, Repose, Sorrow |
 > | **Region** | [[Lucentia]] |
 > | **Pantheon** | [[Lucentian Pantheon]] |
@@ -26,4 +27,4 @@ tags:
 > | **Favored Weapon** | ? |
 > | **Cleric Spells** | ? ? ?|
 
-Tival is a [[Lucentia|Lucentian]] god for those whose woes cannot be cured. He offers sympathy and company, a shoulder to cry on and a helping hand when needed.
+Tival is a lesser [[Lucentia|Lucentian]] god for those whose woes cannot be cured. He offers sympathy and company, a shoulder to cry on and a helping hand when needed.

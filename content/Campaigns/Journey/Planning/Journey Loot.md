@@ -49,4 +49,5 @@ draft: true
 	- C3
 	- C3
 	- 200 GP
+
 ![[Rewards]]

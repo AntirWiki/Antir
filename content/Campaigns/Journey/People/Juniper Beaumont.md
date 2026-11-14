@@ -29,13 +29,14 @@ Juniper Beaumont is an acolyte of the [[Lucentian Pantheon|Lucentian]] church in
 
 They are well liked by the people of Elmhollow, even those not involved with the church. They're a devoted acolyte to [[Lumina]], and most members of the congregation expect that they will take over the church when their parents retire.
 
-
+For unknown reasons, they attacked Elmhollow alongside a hoard of undead, and kidnapped their father, Silas. They fled towards Zauberei, and were pursued by the [[Elmhollow Party]].
 
 # Description
 Juniper is a half-elf with pale freckled skin, green eyes, and red hair that's shoulder-length in the back and shorter on the sides and front. They are not especially tall, and have an average build.
 
 When they attacked Elmhollow, they wore massive plate armor made of cursed dead wood, bone, and fur. They wore a deer's antlered skull as a helmet, behind which their eyes glowed a bright sickly green. On their back was a massive sword, made of the same wood and bone as their armor, burning with green flames. 
 
+![[JuniperArmor.png]]
 %%
 # GM Notes
 [[Kyrillos]]' influence imprinted on them during the Flashback

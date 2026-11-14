@@ -9,6 +9,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |
+> | **Pronouns** | She/Her |
 > | **Domains** | Cities, Travel, Trickery |
 > | **Region** | [[Lucentia]] |
 > | **Pantheon** | [[Lucentian Pantheon]] |

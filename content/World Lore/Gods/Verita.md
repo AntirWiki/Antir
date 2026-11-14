@@ -10,7 +10,8 @@ aliases:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | Lucent Verita |
-> | **Domains** | Duty, Sun, Truth |
+> | **Pronouns** | She/Her |
+> | **Domains** | Duty, Fire, Truth, Zeal|
 > | **Region** | [[Blackwing]] |
 > | **Symbol** | ? |
 > | **Followers** | Soldiers, Guards, Healers |
@@ -21,10 +22,10 @@ aliases:
 > |  ----|  ----|
 > | **Divine Attribute** | Strength or Wisdom |
 > | **Divine Font** | Heal or Harm |
-> | **Sanctification** | Can choose Holy |
+> | **Sanctification** | Must choose Holy |
 > | **Divine Skill** | Athletics |
 > | **Favored Weapon** | Gun Sword |
-> | **Cleric Spells** | ? ? ?|
+> | **Cleric Spells** | ? ? 4th: Fire Shield|
 
 >They retreated to the lands of Southeastern Antir, where they built white temples of marble and glass, each tower a finger of accusation pointed at the heavens. There, they await the day when truth's blinding light will scour the world clean.
 >To this day, pilgrims walking the road to these white cities speak of how the light feels different there - harsher, purer, like staring into the sun itself.

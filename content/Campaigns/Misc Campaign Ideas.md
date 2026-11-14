@@ -36,3 +36,5 @@ Group of enemies/monsters where one is a “spotter”/watcher that doesnt reall
 Tactical pole vaulting
 
 Conclave
+
+Nine coin/gem/something puzzle. One is fake. If coins are placed in a statue’s hands, it will lower the hand holding the fake. It will do this twice. Maybe false coin is a key? Or debuffs a later boss or trap?

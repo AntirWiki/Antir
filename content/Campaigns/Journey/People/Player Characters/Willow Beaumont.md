@@ -25,8 +25,10 @@ aliases:
 > | ---- | ---- |
 > | [[Juniper Beaumont]] | Sibling |
 > | [[Thistle Nightingale]] | Acquaintance |
-> | [[Kirturok Stonehoof]] | Family friend |
 > | [[Otto Von Geist]] | ? |
+> | [[Faeleth Nightsong]] | Companion |
+> | [[Kirturok Stonehoof]] | Family friend |
+> | [[Silas Beaumont]] | Father |
 > | Waxwing | Cat |
 
 Willow Beaumont is an acolyte of the [[Lucentian Pantheon|Lucentian]] church in the town of [[Elmhollow]]. Her parents are the founders and priests of the church, and her sibling [[Juniper Beaumont]] is also an acolyte.

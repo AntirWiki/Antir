@@ -21,7 +21,7 @@ Guild members are given a badge in a metal that shows their rank: copper, silver
 Most guild quests are posted with a required rank, higher ranked quests being more dangerous but more profitable. These ranks are each further divided into titles, as follows:
 
 ### Initiates
-“Pups” / “Sparks” - Bronze clearance
+Bronze clearance
 
 New recruits and probationary members entrusted only with low-risk assignments: escort work, scouting within settled regions, courier duties, and minor monster suppression. At times, their work borders on the menial – pest control, labor assistance, or other tasks in service to local communities.
 
@@ -30,7 +30,7 @@ Initiates are typically required to operate under the supervision or approval of
 Advancement from this rank can occur quickly, particularly for individuals who arrive with prior experience. Bronze contracts offer little financial reward.
 
 ### Pathfinders
-“Runners” / “Embers” -  Silver clearance
+Silver clearance
 
 Proven adventurers capable of independent travel and sound field judgment. Commonly assigned to exploratory missions, caravan protection, and moderate threat elimination.
 
@@ -40,7 +40,7 @@ They are typically provided shared barracks accommodations.
 This rank forms the backbone of the guild. In rare cases, experienced individuals may be inducted directly at this level. Silver contracts generally provide consistent financial reward.
 
 ### Vanguards
-“Fangs” / “Flamebearers” - Silver clearance
+Silver clearance
 
 Veteran Pathfinders entrusted with leadership in the field. Vanguards command small parties and are expected to respond to regional crises, particularly where higher authority is unavailable.
 
@@ -48,7 +48,7 @@ They are granted: formal party command authority, the right to register official
 Some Vanguards are afforded private quarters within guild barracks.
 
 ### Keepers
-“Claws” / “Scale-Keepers” - Gold clearance
+Gold clearance
 
 Highly trusted defenders assigned to major population centers or volatile frontiers. Keepers are authorized to undertake high-risk contracts involving powerful magical threats, territorial defense, and relic retrieval.
 
@@ -59,7 +59,7 @@ Keepers are granted: access to elite magical equipment, authority to deploy mult
 Many guild members remain at this rank permanently. In rare cases, Keepers may apprentice under a Guildheart.
 
 ### Champions
-“Alphas” / “Drakesworn” - Gold clearance
+Gold clearance
 
 Elite adventurers entrusted with matters of continental significance: dragon hunts, large-scale incursions, catastrophic magical events, and politically sensitive crises.
 
@@ -77,7 +77,24 @@ Champions are often considered potential successors to the [[#Guildhearts]].
 
 ## Services
 ### The Grand Leger
-Collectively, guilds serve as hubs of information and resources. Beyond being excellent places to swap stories, each guild houses a Grand Ledger — a magically connected board, linked by arcane leylines to every other guild across the continent. The Ledgers carry local and national news, monster sightings, calls for aid, and even weather predictions.
+All guilds contain what is known as the Grand Ledger, a requirement of every recognized guildhall and often the final addition made before a newly established branch is permitted to officially open. Originally invented by Rowan Leyfell of Foxfire University, the Grand Ledger allows guilds across Antir to maintain a constant connection with one another through the magical leylines that stretch between them. This network allows information to travel between guildhalls far more quickly than any ordinary messenger could manage.
+
+The Ledger itself is a massive bulletin board, typically mounted or posted somewhere prominent within the guildhall. It is covered in sheets of special scrolls, supplied to guilds from an infinite-parchment book artifact developed in Zauberei. Although the sheets appear mostly blank, writing placed upon them can be carried through the Ledger network and reproduced on the Grand Ledgers of other guildhalls.
+
+Information is generally divided into three broad sections: News, Guild Notices, and Quests. News contains reports from the surrounding area as well as notable events from major cities and across the continent. Guild Notices concern matters relevant to the guilds themselves, such as member announcements, inter-guild communications, travel advisories, and other official business. Quests contain requests and contracts submitted by individuals, communities, businesses, and other organizations seeking the guild's assistance.
+
+Not every report is immediately treated as an official notice. Information submitted to a guild is first reviewed by the Guild Clerk, who determines its credibility, relevance, and appropriate distribution. A farmer reporting a pack of wolves near their property, for example, may result in a local notice being sent to nearby guildhalls. If several similar reports begin appearing, the guild may elevate the warning and distribute it more widely. 
+
+The distance a notice travels is determined by magical stamps kept by each guild clerk. A bronze stamp is used for ordinary local notices and sends the information to guildhalls within a limited surrounding area. A silver stamp allows information to travel much farther, making it appropriate for significant regional events or threats. Every guild is also entrusted with a single gold stamp, reserved strictly for widespread emergencies. A gold-stamped notice is transmitted to every guild connected to the Grand Ledger network, regardless of distance.
+
+The Guild Clerk is responsible for maintaining the Grand Ledger, reviewing submitted reports, posting official notices, and determining the appropriate level of distribution. Their position carries considerable responsibility; an incorrectly distributed warning could cause unnecessary panic, while failing to circulate a genuine threat could put travelers and guild members in danger.
+
+Quests posted to the Ledger follow a simple progression. A new contract is marked REQUESTED until a guild member or party agrees to take responsibility for it, and has a recommended rank. Once accepted, it is marked ACCEPTED or IN PROGRESS, indicating that someone is actively handling the matter. Upon completion, the guild records the outcome and marks the request COMPLETED, after which the notice is eventually archived. This allows guilds to keep track of ongoing work while preserving a record of previous requests and their outcomes.
+
+For example, a guild might first receive reports of undead deer emerging from the Silent Woods. The report could initially appear as a local warning while the guild investigates its credibility. If the sightings are confirmed, the information may be circulated to nearby guildhalls. A local church concerned about the creatures could then submit a formal request for their removal. Once a guild party accepts the contract, the Ledger records that the matter is being handled, allowing other guilds to see that assistance has already been dispatched.
+
+Because of the Grand Ledger, a guildhall is never truly isolated. A roadside guild may know about a storm dozens of miles away, receive a request for aid from another branch, warn travelers about a dangerous road, or learn of a strange occurrence in a distant corner of Antir within a matter of minutes. For this reason, the Grand Ledger has become one of the defining features of the guilds themselves. A building may serve as an inn, training hall, or meeting place, but it is the presence of the Grand Ledger, and the connection it provides to the wider guild network, that establishes it as a true guildhall.
+
 ### Guild Supply
 All guilds provide basic shelter and stocked gear (potions, armor, weapons, scrolls), typically offered at discounted rates – or free, depending on one’s rank. The quantity and quality of these supplies vary with the guild’s size and standing. Some of the larger guilds even offer in-house healing services. 
 

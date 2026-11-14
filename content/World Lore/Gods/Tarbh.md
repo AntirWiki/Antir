@@ -9,6 +9,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |
+> | **Pronouns** | He/Him |
 > | **Domains** | Family, Luck, Toil, Wealth |
 > | **Region** | [[Lucentia]] |
 > | **Pantheon** | [[Lucentian Pantheon]] |

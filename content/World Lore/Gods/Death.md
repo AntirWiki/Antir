@@ -9,6 +9,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | The White Mare |
+> | **Pronouns** | She/It |
 > | **Domains** | Death, Vigil |
 > | **Region** | [[Antir]] |
 > | **Symbol** | Horses, especially horse skulls |

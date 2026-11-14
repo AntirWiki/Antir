@@ -13,5 +13,11 @@ Juniper appears and lures Thistle away from the others
 
 They talk, sharing genuine conversation before Juniper tearfully stabs (poisons?) Thistle.
 
-Meanwhile, another agent of Kyrillos (one of the [[Doomed Party]]?) hinders the rest of the party in their goal
+Meanwhile, another agent of Kyrillos (one of the [[Abrail's Party]]?) hinders the rest of the party in their goal
 
+A childrens game where they jump around trying to tag each other while singing a rhyme about the gods. Every time they reach Rhylea they all go *shhhhh* and freeze in place. 
+Ceartas with his shield so big
+Tarbh he has a plow to dig
+Soln with bow so big and grand
+Lumina has healer’s hands
+Rhylea has- *shhhhh*

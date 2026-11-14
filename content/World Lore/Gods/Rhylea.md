@@ -8,6 +8,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | the Shroud Maiden |
+> | **Pronouns** | She/They |
 > | **Domains** | Darkness, Secrecy, Trickery |
 > | **Region** | [[Lucentia]] |
 > | **Pantheon** | [[Lucentian Pantheon]] |

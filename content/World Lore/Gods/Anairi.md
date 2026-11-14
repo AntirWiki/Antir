@@ -8,6 +8,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | The Soldier's God |
+> | **Pronouns** | They/They |
 > | **Domains** | Duty, Sorrow, Toil |
 > | **Region** | [[Lucentia]] |
 > | **Pantheon** | [[Lucentian Pantheon]] |

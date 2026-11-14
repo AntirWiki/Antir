@@ -22,10 +22,9 @@ draft: true
 
 High Minister Amelia Verbena Bouchard is the leader of the Blackwing Ministry of Trade, which oversees all economic activity in [[Blackwing]].
 
-%%
-
 # Description
-Tan skin and long blonde hair
+Amelia is an elf with tan skin and long blonde hair. She has the tall and slender build typical to elves. 
+%%
 ![[amelia.jpeg|200]]
 %%
 

@@ -7,7 +7,8 @@ tags:
 > ### General Info
 > |  |  |
 > |  ----|  ----|
-> | **Titles** | Lucent Lumina, the Mother of Mercy |
+> | **Titles** | Lucent Lumina, Mother of Mercy |
+> | **Pronouns** | She/Her |
 > | **Domains** | Healing, Repose, Sun, Truth |
 > | **Region** | [[Lucentia]] |
 > | **Pantheon** | [[Lucentian Pantheon]] |

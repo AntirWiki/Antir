@@ -8,6 +8,7 @@ tags:
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | Puzzlemaster |
+> | **Pronouns** | He/Him |
 > | **Domains** | Disorientation, Earth, Toil |
 > | **Region** | Northern mountains |
 > | **Symbol** | Maze |

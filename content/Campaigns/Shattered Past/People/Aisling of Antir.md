@@ -9,6 +9,7 @@ tags:
 > ### General Info
 > |  |  |
 > |  ----|  ----|
+> | **Titles** | The Radiant Queen |
 > | **Ancestry** | [[Human]] (Quarter-[[Elf]]) |
 > | **Age** | 17 (in 953) |
 > | **Gender** | Female |
@@ -26,6 +27,8 @@ Aisling of Antir (pronounced Osh-ling) was queen of the [[Lucentia|Holy Kingdom 
 
 # Description
 As a youth, Aisling was a thin but strong girl with long blonde hair and a serious expression.
+
+Later in life she tended to cut her hair short, and had shining golden armor that she often wore for both battle and ceremony. 
 
 # History
 In her youth, Aisling was mostly raised by her lady-in-waiting, an older woman who Aisling saw as a mother. The woman was a devout follower of Lucent, and the teachings she shared with Aisling inspired the girl's devout faith.

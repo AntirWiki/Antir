@@ -23,10 +23,11 @@ aliases:
 > ### Relationships
 > |  |  |
 > | ---- | ---- |
-> | [[Kirturok Stonehoof]] | Friend |
 > | [[Thistle Nightingale]] | Friend |
 > | [[Willow Beaumont]] | ? |
+> | [[Faeleth Nightsong]] | Companion |
 > | [[Juniper Beaumont]] | Friend |
+> | [[Kirturok Stonehoof]] | Friend |
 
 %%
 > | [[Vada]] | Mentor |

@@ -17,14 +17,14 @@ tags:
 
 Dragún Mac Tíre (Pronounced *Dragoon Mack Teer-uh*) is the heart of [[Antir]]'s [[Adventurer's Guild]]. Located in the [[Strioc an Athraithe]] near the border to the [[Silent Woods]], the city is built up around the guild headquarters in the center of town.
 
-The town is known to have an active nightlife, but this is restricted to the bustling downtown area.
+The town is known to have an active nightlife, mostly around the bustling downtown area.
 
 The city attracts butterflies and moths en masse. The reason is unknown, but scholars theorize it is likely fae-related.
 
 # Locations
 **The [[Adventurer's Guild Headquarters]]**, a grand building that houses the leadership and logistics of the guild. It also serves as the center of city government.
 
-**Heroes Square**, a plaza in front of the headquarters that hosts statues of legendary adventurers [[Valerie Bouchard|Corsair Molossus Valerie]] and [[Darios O'Mael|Scalemaster Darios O'Mael]]. Offerings are often left under the statues, often including teeth, bones, flowers, and coins. Smaller statues of famed Guild adventurers line the outer edge of the plaza.
+**Heroes Square**, a plaza in front of the headquarters that hosts statues of legendary adventurers [[Valerie Bouchard|Corsair Molossus Valerie]] and [[Darios O'Mael|Scalemaster Darios O'Mael]]. Offerings are often left under the statues, often including teeth, bones, flowers, and coins. Smaller statues of other famed Guild adventurers line the outer edge of the plaza.
 
 The city hosts several learning institutions, in many different areas of interest. These include both natural skills, like the herbalism and alchemy practiced by [[Witch|Wisdoms]], and magical talents like the arcana of Wizards. Multiple schools of martial arts exist within the city, where old masters train would-be fighters.
 

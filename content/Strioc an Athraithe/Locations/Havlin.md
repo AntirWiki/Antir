@@ -26,6 +26,7 @@ The Havlin Adventurer's Guild
 
 ## Countryside
 Brynhill, a small village
+- Attacked by Juniper on their way to Zauberei. The [[Elmhollow Party]] stopped and helped them recover, and offered to help the mayor find a cure for his ghoul-cursed daughter.
 %%
 # People
 %%
@@ -37,4 +38,4 @@ Brynhill, a small village
 # Geography
 %%
 # History
-The [[Elmhollow Party]] passed through Havlin while following [[Juniper Beaumont|Juniper]] to [[Zauberei]]. They met Avrail and her party %%the [[Doomed Party]]%% at the Havlin Adventurer's Guild in Havelburg.
+The [[Elmhollow Party]] passed through Havlin while following [[Juniper Beaumont|Juniper]] to [[Zauberei]]. They met Avrail and her party %%the [[Abrail's Party]]%% at the Havlin Adventurer's Guild in Havelburg.

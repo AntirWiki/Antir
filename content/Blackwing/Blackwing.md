@@ -14,6 +14,7 @@ tags:
 > | **Trades** | Military, Mining, Salt |
 > | **Government** | Military |
 > | **Religion** | [[Verita]] |
+> | **Symbol** | Black vulture on a white field |
 
 Blackwing is a desert nation in southern Antir, ruled by the military of the [[Blackwing Legion]] and the priests of [[Verita]], goddess of truth.
 
@@ -67,7 +68,7 @@ Many of the magical beings in the desert have increased body temperatures to acc
 
 **Chulls** are large crustaceans that wear a massive rocky shell on their backs, often used as beasts of burden due to their ability to tow large cargo great distances - though not very quickly.
 
-**Spark Lilies** are [pyrophytic](https://en.wikipedia.org/wiki/Pyrophyte) flowers known for starting spontaneous fires when blooming in large quantities. The wildfires they cause typically burn up the flowers, but the thermal gusts disperse their fireproof seeds far across the savannah.
+**Spark Lilies** are magical [pyrophytic](https://en.wikipedia.org/wiki/Pyrophyte) flowers known for starting spontaneous fires when blooming in large quantities. The wildfires they cause typically burn up the flowers, but the thermal gusts disperse their fireproof seeds far across the savannah.
 
 %%
 Colony creatures, territorial, burrowers? (Meercat)

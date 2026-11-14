@@ -45,3 +45,12 @@ As a captive of the Lord of Gilded Leaves, Kyrillos capitalized on the archfae's
 After spending a century helping the Lord win the title of the Autumn King, Kyrillos requested a physical form as payment. The Autumn King obliged, but was tricked, and Kyrillos drew him into the great arboreal titan he created. The two, fighting for control in their new form, wreaked havoc through the Feywild and into Antir, tearing into reality near [[Marigold]] and moving towards [[Alturon]]. See [[Black Autumn]].
 
 The titan of oak was defeated, and the Autumn King banished. Kyrillos' damaged soul was sealed away in a great dead oak tree far from Alturon. The malaise that seeped from this vessel had a deadly effect on the nature around it, ultimately creating the [[Silent Woods]].
+
+%%
+### Escape from the Silent Wood
+After centuries imprisoned in the oak, Kyrillos - warped by time and spiritual damage into something demonic - was awakened by the Autumn King's rise to power in [[Taluvhas]]. In 1367 BR Kyrillos lured the [[Elmhollow Party]] to the tree, and managed to gain control over the young [[Juniper Beaumont]].
+
+When the Autumn King began enacting his apotheosis, Kyrillos began to use Juniper - enclosed in armor made from the very tree he'd been imprisoned in - to capture mortals and drag them into the wood so the lich could tap them for power. Once he had gained enough strength, he took full control of Juniper and left the Silent Wood. On his way out, he attacked [[Elmhollow]] and killed Juniper's father Silas, raising a horde of Ghouls from Elmhollow's residents and raising Silas to act as a cleric of the Autumn King.
+
+Thus empowered, he went to [[Zauberei]] to claim his reliquary-spellbook from the library of [[Foxfire Academy]] and sent Silas to claim the body of [[Ninyva O'Niamh]] from its basement. Though he was successful in reclaiming the book, Silas was stopped by the [[Elmhollow Party]]. From there, Kyrillos - still possessing Juniper - began making his way to Taluvhas to intercept and seize control of the Autumn King's apotheosis.
+
