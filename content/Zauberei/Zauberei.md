@@ -2,6 +2,8 @@
 tags:
   - country
   - city
+  - shattered-past
+  - journey
 ---
 > [!infobox]
 > ## Zauberei
@@ -31,20 +33,20 @@ id: Zauberei
 image: ZaubereiCityMap.jpg
 height: 700px
 defaultZoom: 8
-marker: Village,-1.856689453125,2.9866535663604736,Zauberei Adventurer’s Guild#Whitewall Guildhall,,
+marker: Village,-1.856689453125,2.9566535663604736,Zauberei Adventurer’s Guild#Whitewall Guildhall,,
 marker: Village,-2.4439290165901184,2.9124348163604736,Zauberei Adventurer’s Guild#Earthwall Guildhall,,,
-marker: Village,-1.5389811098575592,2.4554035663604736,,Honeyed Ham Inn,,
+marker: Village,-1.5389811098575592,2.4554035663604736,Honeyed Ham Inn,,,
 marker: Kingdom,-1.4608561098575592,2.7288410663604736,,Council Hall,,
 marker: Landmark,-1.2967936098575592,3.1116535663604736,Foxfire Academy,,,
-marker: default,-0.786376953125,2.5725910663604736,,River Gate,,
+marker: default,-0.786376953125,2.6325910663604736,,River Gate,,
 marker: default,-2.208251953125,1.1272785663604736,,Forest Gate,,
 marker: Kingdom,-2.33203125,1.4388022422790527,,Army Headquarters,,
-marker: Village,-1.848876953125,2.8069660663604736,,Silver Fox Inn,,
+marker: Village,-1.848876953125,2.8569660663604736,,Silver Fox Inn,,
 marker: default,-2.661376953125,3.0608723163604736,Mountain Gate,,,
 
 ```
 %%
-![[ZaubereiCityMap.jpg]]
+![[Pictures/ZaubereiCityMap.jpg]]
 ## Outskirts
 As the buildings within Earthwall become more and more tightly packed, some have chosen to expand beyond the safety of the city walls - or have been forced out. Many of these residents hope that the outer wall will be expanded soon (an event that happens about once a century), and their homes will become part of the Earthwall district.
 ### Smokewall
@@ -79,8 +81,11 @@ The Schimwood neighborhood is wedged between the mountain foothills and the Whit
 ### Cederhout
 The most prominent feature of this neighborhood is the massive Cedar tree that towers hundreds of feet tall. The tree seems to be sacred to local fae, and its lower branches are always decorated with ribbons, trinkets, and other offerings placed by locals. 
 
+Many of the residents here are miners and loggers who go out the Mountain Gate to do their day's work.
+
 ### Gildepark
-The largest park in Earthwall is surrounded by the headquarters of those guilds not quite wealthy enough for a guildhall in Whitewall; spinners, tanners, butchers, and the like. 
+The largest park in Earthwall is surrounded by the halls of those guilds not quite wealthy enough for a headquarters in Whitewall; spinners, tanners, butchers, and the like. 
+
 ### Beacon Hill
 Beacon Hill, on the northeast side of the city, is a middle class neighborhood built up on a hillside that overlooks the rest of the city. 
 - **The Lighthouse** is a signal tower built atop beacon hill with a magical light that allows airborne travelers to find the city in foggy weather. It also acts as a metaphysical beacon, with a (heavily guarded) teleport circle on its bottom floor to which all teleports to the city are redirected. 

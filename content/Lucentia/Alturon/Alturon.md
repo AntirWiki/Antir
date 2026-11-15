@@ -91,7 +91,7 @@ Near the southern gate, a market catering to travelers and upper-middle-class ci
 ## The Whispers
 The least reputable neighborhood in Alturon.
 
-Beneath its streets are the **Warrens**, a collection of twisting tunnels that none have ever fully mapped.
+Beneath its streets are the **Warrens**, a collection of twisting tunnels that none have ever fully mapped. These are most frequented by goblins and ratfolk.
 %%
 - Inner Market
 - Estates
