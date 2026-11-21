@@ -9,13 +9,13 @@ draft: true
 > ### General Info
 > |  |  |
 > |  ----|  ----|
-> | **Region** | Northeastern [[Antir]] |
+> | **Region** | [[Titan's Reach]] |
 > | **Size** | City-State |
 > | **Trades** | Hunting, military |
 > | **Government** | Matriarchal Monarchy |
 > | **Religion** | Moon-worship |
 
-The nation of the owlkin [[Moondancer|Moondancers]] sits atop one of the highest mountains in the northeastern corner of [[Antir]]. Their many-tiered city state is almost impossible to access without flight, and thus is almost impossible to access by any other than its native inhabitants.
+The nation of the owlkin [[Moondancer|Moondancers]] sits atop one of the highest mountains in the [[Titan's Reach]], in the northeastern corner of [[Antir]]. Their many-tiered city state is almost impossible to access without flight, and thus is almost impossible to access by any other than its native inhabitants.
 
 They are ancestral enemies of the [[Hallit]], with whom they have been competing for resources in the northern mountains for generations.
 

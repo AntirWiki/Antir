@@ -23,7 +23,7 @@ Zauberei is a city-state located in the northeastern corner of [[Antir]]. It is 
 
 It is also the primary trading destination for the [[Hallit]] of the northern and eastern mountains.
 
-It shares its western border with [[Strioc an Athraithe]], and past the eastern mountains is the land of the [[Giant|Giants]].
+It shares its western border with [[Strioc an Athraithe]], and past the eastern [[Titan's Reach]] mountains are the lands of the [[Giant|Giants]].
 
 # Locations
 The majority of the country's trade and population are found in the capital, Zauberei City.
@@ -70,26 +70,26 @@ Few live outside the southern Mountain Gate by choice. This road sees the least 
 
 The outer city has a magically-built wall of packed earth. The larger streets in this district can be raised as additional walls in case of emergency, turning the entire outer city into a labyrinth of dead ends for any potential invaders.
 
+### Beacon Hill
+Beacon Hill, on the northeast side of the city, is a middle class neighborhood built up on a hillside that overlooks the rest of the city. 
+- **The Lighthouse** is a signal tower built atop beacon hill with a magical light that allows airborne travelers to find the city in foggy weather. It also acts as a metaphysical beacon, with a (heavily guarded) teleport circle on its bottom floor to which all teleports to the city are redirected. 
+- There are stables on the hilltop for pegasi, gryphons, and other flying mounts.
+
 ### Bingley’s End
 Bingley’s End, on the south side of the city, has many workshops, smithies, and other artisan's workplaces - particularly those that make a lot of noise. Unsurprisingly, this is also where the Adventurers are kept.
-- The [[Zauberei Adventurer’s Guild#Earthwall Guildhall|Earthwall Adventurer's Guild]] a crowded combination of guildhall, tavern, and inn, is located in the south of the city near the markets
+- The [[Zauberei Adventurer’s Guild#Earthwall Guildhall|Earthwall Adventurer's Guild]], a crowded combination of guildhall, tavern, and inn, is located in the south of the city near the markets
 - **Bingley's Emporium** is a gadget shop selling clockwork pieces, tools, instruments, and any number of other strange mechanical works. The gnome woman who runs it - Lumbra Bingley - is not the founder, nor is she related to them; the Bingley name is passed down from owner to owner.
 
 ### Schimwood
 The Schimwood neighborhood is wedged between the mountain foothills and the Whitewall, so spends most of the day in shadow. These undesirable conditions make it a haven for criminals and the poorer residents of the city.
 
 ### Cederhout
-The most prominent feature of this neighborhood is the massive Cedar tree that towers hundreds of feet tall. The tree seems to be sacred to local fae, and its lower branches are always decorated with ribbons, trinkets, and other offerings placed by locals. 
+The most prominent feature of this neighborhood is a massive Cedar tree that towers hundreds of feet tall. The tree seems to be sacred to local fae, and its lower branches are always decorated with ribbons, trinkets, and other offerings placed by Zauberans. 
 
 Many of the residents here are miners and loggers who go out the Mountain Gate to do their day's work.
 
 ### Gildepark
 The largest park in Earthwall is surrounded by the halls of those guilds not quite wealthy enough for a headquarters in Whitewall; spinners, tanners, butchers, and the like. 
-
-### Beacon Hill
-Beacon Hill, on the northeast side of the city, is a middle class neighborhood built up on a hillside that overlooks the rest of the city. 
-- **The Lighthouse** is a signal tower built atop beacon hill with a magical light that allows airborne travelers to find the city in foggy weather. It also acts as a metaphysical beacon, with a (heavily guarded) teleport circle on its bottom floor to which all teleports to the city are redirected. 
-- There are stables on the hilltop for pegasi, gryphons, and other flying mounts.
 
 ### Unserberg
 This neighborhood in the north of the city, next to the River Gate, is mostly made up of humans and orcs with [[Hallit]] heritage. Furs, meats, and monster parts are sold here, imported from the tribes in the northern mountains. 
@@ -123,6 +123,7 @@ Zauberei's higher end market, where gold coins are more common than silver.
 
 ## Countryside
 Other notable locations beyond the city include:
+- The [[Titan's Reach]], the mountain range east of Zauberei that separates it from the lands of the Giants.
 - [[Luscgard]], a small town south of Zauberei City built up around an ancient tomb. 
 - The [[Kazadun Peaks]], a range of floating mountains near the southeastern border
 - [[Carnaan]], a mining and logging town in the south, built on the side of a mountain.

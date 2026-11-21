@@ -19,16 +19,15 @@ Plan on 2-4 sessions per level
 
 4 - Winter - Athraithe 
 	[[Food Hoard]]
-	[[Rock's Rival]] (in marigold?)
 
 5 - Winter - Kingdom
 	Arrival in Alturon
 	[[Midnight Gospel]]
-	[[On Trial]]
+	[[Aisling’s Tomb]]
 
 6 - Spring - Kingdom
-	Getting support from the Kingdom? Sealing magic from a priest Archmage Ivana or Willow’s mom knows?
-	Needs help with their research, classic dungeon dive?
+	[[On Trial]]
+	[[Solnite Priest]]
 
 7 - Spring - Kingdom/border town
 	[[Charlatan]], rumors of Autumn King's ascension

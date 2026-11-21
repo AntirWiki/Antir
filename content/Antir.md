@@ -20,12 +20,13 @@ marker: City,-0.2602783203125,2.68,Owl Nation,,,
 marker: Region,-3.71524658203125,0.5540625,Taluvhas,,,
 marker: Forest,-0.42462158203125,1.5,Everweald,,,
 marker: Region,-3.441436767578125,2.55908203125,Archipelago,,,
+marker: Forest,-0.9973957538604736,2.7858071327209473,Titan's Reach,,,
 
 ```
 %%
 ![[Antir Map.jpg|right|600]]Antir is a large continent that is home to several nations and many peoples. The climate is largely temperate, except for the desert in the southern reaches of the continent.
 
-It is bordered to the north by the [[Everweald]], to the south by [[Taluvhas]], and to the east by the land of the [[Giant|Giants]]. There is also a small [[Archipelago]] off the southern coast
+It is bordered to the north by the massive forest of the [[Everweald]]. Beyond the southern mountains is [[Taluvhas]], and to the east, beyond the [[Titan's Reach]] mountain range, are the lands of the [[Giant|Giants]]. There is also a small [[Archipelago]] off the southern coast
 
 # Locations
 The continent is divided into five main regions:

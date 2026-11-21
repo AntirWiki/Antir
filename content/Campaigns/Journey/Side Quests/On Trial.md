@@ -19,4 +19,4 @@ If they fail to defend themselves and are sentenced, Willow is sentenced to deat
 
 As is customary, the judge asks for a sign from the gods if any disagree with this ruling. At that moment, light shines from the window - despite it being east-facing near sundown - and illuminate the entire party - except Willow. Lumina knows they have an important mission, but cannot abide the necromancer even despite that. Shocked and awed, the judge pardons the party, but Willow is still imprisoned for execution the following dawn.
 
-Prison break.
+Prison break OR trial by combat?

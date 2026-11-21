@@ -3,7 +3,6 @@ tags:
   - location
 ---
 The [[Adventurer's Guild]] has two branches in the city of [[Zauberei]], one in the Earthwall District and one in the Whitewall District.
-
 # Earthwall Guildhall
 Being located in Earthwall, it caters to lower-ranked adventurers and clients with simpler or easier requests.
 

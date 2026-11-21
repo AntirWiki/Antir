@@ -54,3 +54,4 @@ When the Autumn King began enacting his apotheosis, Kyrillos began to use Junipe
 
 Thus empowered, he went to [[Zauberei]] to claim his reliquary-spellbook from the library of [[Foxfire Academy]] and sent Silas to claim the body of [[Ninyva O'Niamh]] from its basement. Though he was successful in reclaiming the book, Silas was stopped by the [[Elmhollow Party]]. From there, Kyrillos - still possessing Juniper - began making his way to Taluvhas to intercept and seize control of the Autumn King's apotheosis.
 
+%%
