@@ -22,6 +22,7 @@ Years in modern [[Antir]] are measured from the founding of the kingdom, which i
 - Other peoples begin arriving in Antir, such as the beastfolk, [[Hallit]], and [[Skell]] from the outskirts, and the goblins from below ground.
 - 946-953: The [[Three Kings War]] is fought between royal brothers [[Lasairian of Antir|Lasairian]], [[Faolan of Antir|Faolan]], and [[Cianan of Antir]]. Cianan emerges victorious but with poor support.
 - 953: Remnants of Lasairian's army undermine the kingdom, culminating in the [[Alturon#Siege of 953|Siege of Alturon]]. They are stopped by [[Tooth and Claw]].
+- 953: The first Eldritch Assembly is held by the [[Catsi Coven]] in the ruins of [[Catsi Crossing]].
 - 960: Cianan abdicates the throne to his sister [[Aisling of Antir]], who unifies the church of Lucent and the Antiran throne. The nation is renamed to the Holy Kingdom of Antir.
 - 1021: Lucentian Bishop Felim rebels against Aisling, causing the goddess to schism into [[Lumina]] and [[Verita]].
 - 1077: The [[Autumn King]], fused with the lich [[Kyrillos]], rises and attacks Alturon. The lich is sealed in [[Silent Woods]] and the fae king is banished from Antir.

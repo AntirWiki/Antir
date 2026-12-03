@@ -21,6 +21,9 @@ marker: Region,-3.71524658203125,0.5540625,Taluvhas,,,
 marker: Forest,-0.42462158203125,1.5,Everweald,,,
 marker: Region,-3.441436767578125,2.55908203125,Archipelago,,,
 marker: Forest,-0.9973957538604736,2.7858071327209473,Titan's Reach,,,
+marker: City,-1.57568359375,2.0048828125,Catsi Crossing,,,
+marker: City,-1.32958984375,1.7197265625,Dragun Mac Tire,,,
+marker: City,-1.55615234375,1.1064453125,Alturon,,,
 
 ```
 %%

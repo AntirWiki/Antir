@@ -87,7 +87,8 @@ This neighborhood in the south eastern quarter is home to many jewelers, invento
 
 ## Shield Street Mall
 Near the southern gate, a market catering to travelers and upper-middle-class citizens, with many exotic goods for sale.
-
+ - Blair’s Blades is a weapon shop run by an excitable human man named Blair. %%Has a deep rivalry with Viraman of Steelskin Armory%%
+ - Steelskin Armory is an armor shop run by a stoic dwarven man named Viraman. %%Has a deep rivalry with Blair of Blair's Blades%% 
 ## The Whispers
 The least reputable neighborhood in Alturon.
 

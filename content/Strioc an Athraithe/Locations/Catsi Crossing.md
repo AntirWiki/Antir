@@ -10,7 +10,7 @@ tags:
 > |  ----|  ----|
 > | **Region** | [[Strioc an Athraithe]] |
 > | **Size** | City-State |
-> | **Trades** | Witchcraft |
+> | **Trades** | Witchcraft, River shipping |
 > | **Government** | The [[Catsi Coven]] |
 > | **Religion** | [[Witch Queen]] |
 
@@ -21,22 +21,55 @@ It is also the center of the fae energies that permeate Strioc an Athraithe. The
 The city is made up of colorful stone and wood buildings, windmills, and various buildings for coven activities.
 
 # Locations
-The **Hall of Synod**, one of the largest buildings in the town, is the meeting place of all Antir's witches during their decennial gatherings.
+![[Catsi Crossing.jpg]]
+>[!recite] Catsi Crossing
+>At first glance, the city of Witches seems like any other good-sized town along the road. Larger than most, but that's not surprising, since this is the best place to cross the Fuildhrag river or send a boat downstream.
+>
+>On second glance, however, the peculiarities become apparent. Many of the colorful buildings look organic in their layouts or construction, like they grew rather than being built. One establishment is just a giant hollow tree growing right next to the main street. Almost half of the stores seem to be offering potions or some other magical goods.
+>
+>There are herbs and mushrooms growing *everywhere* - outside of buildings, between cobblestones, even on some roofs. The giant mushrooms seen throughout Athriathe are here as well, growing on the side of the road as tall as trees and almost as common.
+>
+>Finally, you notice the people. An unusual number of beastfolk, but even the other peoples - mostly humans and elves - often have some sort of animal-like features - ears, tails, antlers, and the like. Some even have features that look plant-like, or crystalline. You can see a few wearing the distinctive wide-brimmed hats that mark them as witches.
+
+## Witches Quarter
+Witches can be found throughout town, but most of them congregate in the **Witches Quarter** on the north side of the river.
+- The **Hall of Synod**, the largest building in the town, is the meeting place of all Antir's witches during their decennial gatherings.
+- Rafia is an intense kholo woman better known as the **Forge Witch**. Her contract with a spirit of flame and craft lets her work enchanted tools, blades, and armor like no others, which she sometimes sells from her forge in the Witches Quarter.
+
+## Bridgeway
+The main street south of the bridge has the most vibrant market of the city, with many establishments that cater to travelers. The bridge itself even has a few businesses and market stalls built on it.
+- The **Catsi Crossing [[Adventurer's Guild]]** is based out of a massive hollow holly tree that grows south of the bridge.
+	- Led by the elven witch [[Isobel Calina]]
+- **Rufus's Bladeworks** is a mundane blacksmith's shop on Bridgeway. It is run by the shy kholo smith **Rufus**, brother to the Forge Witch Rafia. He sells a few weapons with simple enchantments (made by his sister) and can transfer runes, but sends anyone looking for more magic to Rafia.
+- **Cat's Cradle**, on the bridge, is the most traveler-friendly magic shop in town, run by a witch named **Milerith**, an Aiuvarin man with feline ears and whiskers.
+- A shop with "**Brews**" hastily painted on the sign is run by a mushroom leshy alchemist who rarely speaks. Some people call them **Brewer**. They follow customers around, staring at them until they leave the store. Despite all that, they make the best potions in town.
+
+%%
+## Southtown
+
+## Dockside
+
+%%
 
 # People
+The **Triumvirate** lead the Catsi Coven and, by extension, the town.
+- [[Siobahn Mac Cuilinn]] is a tan-skinned human woman with big curly hair who speaks for the traditional Wisdoms of the coven.
+- [[Imogen O'Hara]], a pale halfling woman with ram’s horns, represents the classical witches.
+- Old Man Alder is an ancient elven man with skin like gnarled bark. He represents the hags of the coven.
 
 # Government
-Catsi Crossing is led by the Catsi Coven, who meet in full once per decade in the town to direct the primal casters of Antir.
+Catsi Crossing is led by the [[Catsi Coven]], who meet in full once per decade in the town to direct the primal casters of Antir. The leaders of the Coven - and thus of the town - are the **Triumvirate**, the three witches who lead the coven.
 
-%%
+There is no official guard - Coven members share the responsibility of law enforcement.
+
 # Geography
-%%
+The town is built on both sides of the Fuildhrag river, which flows from the Titan's Grasp mountains in the east all the way past [[Alturon]] to the western coast of the continent.
 
 # History
 ## The Three Kings War
 Catsi Crossing was located near to a well trafficked bridge. The villagers were very used to travelers. So, when [[Faolan of Antir|the Wolf]]’s army came to town during the first year of the [[Three Kings War]], the town was apprehensive if not surprised. The Wolf, in his ambition and arrogance, insisted that Catsi Crossing and every other village in the area swear fealty to him and support him in the war effort. Siobahn, as a leader of the village and ever the stalwart, stubborn curmudgeon, all but kicked the prince and his army out, informing that Catsi Crossing has and always will be independent of “the messy chaos of monarchal life”. 
 
-The prince was slighted, and Yvonne Silvershield, captain of his guard, exacted revenge on the village. Catsi Crossing was put to the torch, on the order of either the Wolf himself or some sycophant of his. Most of the villagers were okay, but one of the main casualties was Wisdom Siobahn O’Breslein. With the woman’s death at the age of 52, [[Ninyva O'Niamh]], aged 16, was the only person capable of taking over the role of village Wisdom.
+The prince was slighted, and [[Yvonne Silvershield]], captain of his guard, exacted revenge on the village. Catsi Crossing was put to the torch. Most of the villagers were okay, but one of the main casualties was Wisdom Siobahn O’Breslein. With the woman’s death at the age of 52, [[Ninyva O'Niamh]], aged 16, was the only person capable of taking over the role of village Wisdom.
 
 Catsi Crossing never quite recovered from the Wolf’s scorching. Bandits were a real problem, especially now that the village was without its guardian witch. As Nini became more comfortable with her powers, these problems subsided, but the village still couldn’t recover. Crops didn’t come back, livestock couldn’t flourish as it once did, and everyone was kinda bummed. The village’s saving grace, ironically, came with a marching wizard battalion flying the flag of [[Cianan of Antir|the Fox]]. The future king had received a poisonous arrow to the gut courtesy of the Drake, and in all his vulpine wisdom, did not include first aid in his wizard army. Nini, taking advantage of the opportunity, made an agreement with the dying king: she would heal him to full fighting spirit. In exchange, the Fox would do everything in his power, should he become king, to house, protect, and make new lives for Nini’s people. The deal was struck, the king returned to the battlefield, and the rest is history. 
 

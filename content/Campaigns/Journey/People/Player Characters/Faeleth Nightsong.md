@@ -10,7 +10,7 @@ aliases:
 ---
 > [!infobox]
 > ## Faeleth Nightsong
-> ![[faelethpic.png|200]]
+> ![[faeleth-cori-fin3.jpg|200]]
 > ### General Info
 > |  |  |
 > |  ----|  ----|
@@ -78,3 +78,8 @@ When Faeleth wakes, still kneeling in the sacred grove, she finds that a single 
 %%
 ## Adventuring
 In Autumn of 1372BR, following signs from her god, Faeleth met the [[Elmhollow Party]] in [[Zauberei]] just before they entered the crypts to confront the undead [[Silas Beaumont]]. She joined them, and afterwards remained with the group, hoping they held answers about her mysterious vision.
+
+%%
+# J notes
+Lured into the wood by Kyrillos or an autumn lord so Saelethil could be used as a sacrifice to awaken Kyrillos?
+%%

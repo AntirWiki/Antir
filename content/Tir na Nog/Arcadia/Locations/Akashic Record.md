@@ -8,4 +8,4 @@ It is currently located parallel to [[Foxfire Academy]] in the mortal world.
 
 It is overseen by a librarian, an archfae with a head like a featureless equine skull and a long red robe that conceals innumerable hands. 
 
-The library is often visited by academically inclined spirits of all kinds, and by those mortals powerful enough to walk between planes, such as experienced wizards and elder dragons. 
+The library is often visited by academically inclined spirits of all kinds, and by those mortals powerful enough to walk between planes, including experienced wizards and elder dragons. 

@@ -12,9 +12,11 @@ Some spirits blur the lines between realms (see [[#Hybrid Spirits]]). For exampl
 The majority of spirits reside in the planes of [[Tir na Nog]], also known as the spirit realm. However, many spirits are frequent visitors to the realm of mortals, and some even reside there permanently.
 
 # Celestials
-If a mortal believes in a being that represents an ideal or a concept, that creates a Celestial. This could be something like a God of Plagues, or a guardian angel. 
+Faith and worship empower Celestial spirits. This could be something like a God of Plagues, or a guardian angel. 
 
-Most celestials reside in [[Tir na Nog#Elysium|Elysium]], the plane of ideals.
+Many celestials - especially Gods - will share power with servants like Angels or mortal Clerics to further their goals across Tir na Nog and the mortal world.
+
+Most celestials reside in [[Tir na Nog#Elysium|Elysium]], the plane of ideals. Some, like the [[Lucentian Pantheon#Lares|Lares]] of the [[Lucentian Pantheon|Lucentian Faith]], live permanently on the mortal plane.
 
 # Devils
 Devils, who represent transactional relationships, are formed by the pleas of the desperate. A being that trades lifespan for wealth, a summoned guard, or a succubus would all be devils.
@@ -24,12 +26,12 @@ Devils are the embodiments of desperation and bargains.
 Devils originate in the [[Tir na Nog#The Hells|The Six Hells]], where sin and selfishness abound.
 
 # The Fae
-[[Fae]] are created by ideas about the natural world and its inhabitants - including sentient beings. Fae often represent twisted or idealized forms of real creatures, like a stag with golden antlers, a tree that sings prophecy, or a personification of a local river. For sentient beings, this could be a person that can swap faces, a great hunter that can never miss a shot, or a woman so beautiful she drives mortals mad. They can also represent forces of nature, like a living storm, a roaring wildfire, or a roaming pack of boulders.
+[[Fae]] are created by imagination. Fae often represent twisted or idealized forms of real creatures, like a stag with golden antlers, a tree that sings prophecy, or a personification of a local river. For sentient beings, this could be a person that can swap faces, a great hunter that can never miss a shot, or a woman so beautiful she drives mortals mad. They can also represent forces of nature, like a living storm, a roaring wildfire, or a roaming pack of boulders.
 
 Due to their connection to nature, fae are the most common spirit to inhabit the mortal plane. Some fae - mostly animal and plant spirits - exist fully in the mortal world, never entering Tir na Nog at all. Those that live in the spirit plane are usually found in the realm of [[Tir na Nog#Arcadia|Arcadia]].
 
 # Demons
-Thoughts of inhuman and unnatural beings, as well as fears in general, cause Demons to be born. A monster that hides under beds, a floating eye that's always watching you, and a beast that sits on your chest and eats your dreams would all be demons.
+Mortal fears cause Demons to be born. A monster that hides under beds, a floating eye that's always watching you, and a beast that sits on your chest and eats your dreams would all be demons.
 
 The oceanic portions of [[Tir na Nog#The Abyss|The Abyss]] are populated by demons of all types, residing upon "islands" that are actually the floating corpses of titanic demons. They are known to be incredibly violent, with the more intelligent breeds forming rudimentary naval crews to assault other islands’ populaces. The depths of the ocean contain more unusual demons, growing larger and more uncanny the deeper one travels. The death of one of these leviathans causes a reverse-whalefall as the corpse rises to the top and is either settled or stripped for resources.
 

@@ -14,11 +14,14 @@ Plan on 2-4 sessions per level
 2 - Fall - Zauberei
 	Foxfire dungeon
 
-3 - Fall - Athraithe
-	[[Guild Intro]]?
+3 - Fall - Catsi Crossing
+	Travel
+	Catsi Crossing - [[Lost Graves]]
 
 4 - Winter - Athraithe 
 	[[Food Hoard]]
+	Vada’s camp (find the bark compass) / Talking to Kuruk
+	Marigold - Gilded Leaves domain?
 
 5 - Winter - Kingdom
 	Arrival in Alturon
@@ -30,6 +33,7 @@ Plan on 2-4 sessions per level
 	[[Solnite Priest]]
 
 7 - Spring - Kingdom/border town
+	Trade caravan?
 	[[Charlatan]], rumors of Autumn King's ascension
 	
 
@@ -49,5 +53,10 @@ Plan on 2-4 sessions per level
 12 - Spring - Taluvhas capital
 	Autumn King's palace
 	Kill Kyrillos before the two can remerge (giant tree monster?)
+
+Timing (delayed due to comfortable pace)
+15 (21) days to catsi crossing
+10 (14) days to marigold
+10 (14) days to Alturon
 
 ![[Encounters]]

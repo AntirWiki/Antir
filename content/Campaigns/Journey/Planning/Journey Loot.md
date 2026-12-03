@@ -25,29 +25,47 @@ draft: true
 	- 60 GP from the college for dealing with sylas
 	- 8 GP from the Duke if they help cure his daughter
 	- 2 GP from the guild if they turn in the spent Coppers' loot
-- 3
-	- P4  
-	- P3
-	- P3
-	- P2 Wayfinders for the party if they join the guild
-	- C4
-	- C4
-	- C3
-	- C3
-	- C2
-	- C2
-	- 120 GP
-- 4
+- 3 - Catsi Crossing
+	- P4 Healer's Gloves from the wisdom leader
+	- P4 Hunter's Arrowhead to Faeleth from a worried townsfolk (old family charm)
+	- P3 Devil's Luck contract if bargaining with the Kylix / P2 Masquerade Scarf if killing the Kylix
+	- P10 +2 Striking Sealing dagger
+	- C4 Fear gem from the Duchess's corpse
+	- C4 Guardian rose from the wisdom leader before sent out
+	- C3 2 lesser healing potions from the bandits
+	- C2 Oil of potency (bandits)
+	- C2 Pusk bone tiles (kylix)
+	- 100 GP from the witches for dealing with Lost Graves
+	- 20 GP from robbing the bandits
+- 4 - Athraithe
 	- P5
 	- P5
-	- P4 +1 Striking rune
-	- P4
+	- P4 Wildwood Ink (dragon blessing if it likes them or mark from the dragon's blood to whoever killed it)
+	- P3 Raven band for Thistle from Kuruk
 	- C5
 	- C5
-	- C4
+	- C4 Bottled Omen from the Seer
 	- C4
 	- C3
 	- C3
 	- 200 GP
+
+4
+- Archer's Bulwark
+- Bag of Weasels
+- Fiend bane rune
+- Blessed tattoo
+- Cloak of repute
+- Demon mask
+- Eye slash (greater) tattoo
+- Golden greaves
+- Healer's Gloves
+- Hunter's Arrowhead
+- Hunter's Brooch
+- Wildwood Ink
+2c
+- Oil of potency
+- Pusk bone tiles
+- Swift sparrow
 
 ![[Rewards]]

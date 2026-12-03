@@ -38,7 +38,7 @@ The identity of his biological parents remains largely unknown -- except for the
 
 At the age of 15, as traditional for gnomeish culture, he chose the first name West for himself. Generally, only family and people he considers himself close to he lets use this name.
 
-From an early age, Hemlocke was taught through rigorous lessons to read and write by his mother, who faithfully adhered to the Gnomeish value of learning and experience. Zella treated him akin to an apprentice, and her authoritarian parenting style caused strain in their relationship, though this education allowed Hemlocke to surpass than the average Antirian in intelligence.
+From an early age, Hemlocke was taught through rigorous lessons to read and write by his mother, who faithfully adhered to the Gnomeish value of learning and experience. Zella treated him akin to an apprentice, and her authoritarian parenting style caused strain in their relationship, though this education allowed Hemlocke to surpass the average Antiran in intelligence.
 
 Despite his mother's best efforts, Hemlocke was unable to do magic for reasons Zella was never able to discover. This inability instilling into adulthood a desperate desire for approval despite his shortcomings and a perfectionist attitude.
 
@@ -52,7 +52,7 @@ Their relationship wasn't all disdain, however. Indeed, Zella allowed the curiou
 Hemlocke met Cianan during the mage-prince's apprenticeship to Zella, and the pair quickly became close. When Cianan's apprenticeship ended, Hemlocke accompanied him back to [[Alturon]] as the prince's steward. 
 
 ### Flight from Alturon
-following the coup of [[Faolan of Antir]], Hemlocke assisted in the princes escape back to Zauberei. Historians regard this event as the beginning of Hemlocke's shift to a more martial role under Cianan's servitude. The pair was pursued by the royal guard for an unknown amount of time. Back in Alturon, common public belief was that Hemlocke had kidnapped the prince, and whether he was even alive was uncertain until Cianan entered the [[Three Kings War]].
+following the coup of [[Faolan of Antir]], Hemlocke assisted in Cianan’s escape back to Zauberei. Historians regard this event as the beginning of Hemlocke's shift to a more martial role under Cianan's servitude. The pair was pursued by the royal guard for an unknown amount of time. Back in Alturon, common public belief was that Hemlocke had kidnapped the prince, and whether he was even alive was uncertain until Cianan entered the [[Three Kings War]].
 
 ## Three Kings War
 Hemlocke cared little for the [[Three Kings War|war]] between King Faolan and Prince [[Lasairian of Antir|Lasairian]] -- until Prince Cianan expressed his desire for the throne. This marked the start of a deep fracture between the pair.
@@ -74,7 +74,7 @@ Despite it,
 ## Tooth and Claw
 After the war's conclusion, Hemlocke, alongside the rest of [[Tooth and Claw]], was tasked by Cianan with finding and eliminating the remnants of [[Lasairian of Antir]]'s army that were causing mayhem.
 
-After the [[Alturon#Siege of 953|Siege of Alturon]], he and Cianan entered a romantic relationship.
+After the [[Alturon#Siege of 953|Siege of Alturon]], he and Cianan began a romantic relationship.
 
 ## Consort to [[Cianan of Antir]]
 
@@ -102,7 +102,7 @@ Hemlocke aided in running [[Foxfire Academy]], even after Cianan's death. Follow
 
 Over the years, the pair become more and more of a rare sighting, becoming known as "The Twins of Zauberei", due to their frequency of being discovered around the arcane city. 
 
-Whether they've keep their consciousness or not is unknown; some historians argue that the soul-bound eventually morphed them into one consciousness due to lack of physical bodies to separate them; some argue their consciousness became interwoven with the arcane itself; and some argue they became entities completely encased in an endless ignorant bliss through one another's presence.
+Whether they've keep their consciousness or not is unknown; some historians argue that the soul-bond eventually morphed them into one consciousness due to lack of physical bodies to separate them; some argue their consciousness became interwoven with the arcane itself; and some argue they became entities completely encased in an endless ignorant bliss through one another's presence.
 
 ## Trivia
 

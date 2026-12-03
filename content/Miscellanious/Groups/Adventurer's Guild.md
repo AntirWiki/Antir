@@ -9,6 +9,10 @@ Despite these varied views of adventuring, an adventurer's work is more or less 
 >
 >Membership is 1 gold per month, and we also take a small cut of negotiations and job postings from the guild. You'll also get a badge to prove that you're official.
 
+![[guildsketch.png|right|500]]
+
+*Shown right: Artistic recreation of the original concept for Dragún Mac Tíre’s emblem, recognized as the first adventurer’s guild  (c. 1168)*
+
 The adventurer's guild is an organization that spans across Antir, offering community and support for adventurers of all types.
 
 The symbol of the Guild is a wolf and a dragon, entwined around a sword. It represents legendary heroes [[Valerie Bouchard|Corsair Molossus Valerie]] and [[Darios O'Mael|Sir Darios Scalemaster]], who are seen as the first modern adventurers.
@@ -137,9 +141,7 @@ Send prospective members out on a trial quest? Supervised?
 ## History
 A Brief History of Antir’s Adventuring Guilds
 
-As chronicled by Hisuth Nightingale, Uso Tohko O’Hare, Spruce Leek, and Quilp Bilmblebop; Scholars of Foxfire Academy![[guildsketch.png|right|500]]
-
-*Shown right: Artistic recreation of the original concept for Dragún Mac Tíre’s emblem, recognized as the first adventurer’s guild  (c. 1168)*
+As chronicled by Hisuth Nightingale, Uso Tohko O’Hare, Spruce Leek, and Quilp Bilmblebop; Scholars of Foxfire Academy.
 
 ### Foreword  
 Historians regard Cianan of Antir, the Wizard King, as the ruler whose brief yet tumultuous reign (c. 953 – 960 BR) marked a turning point that beckoned magical dangers upon the world. Prior to his rule, catastrophic otherworldly events were all but unheard of – or, if they had occurred, none lived to tell the tale.

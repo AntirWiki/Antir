@@ -2,11 +2,23 @@
 tags:
   - group
 ---
-The Catsi Coven is a collection of witches, wisdoms, and other rural elders founded by [[Ninyva O'Niamh]] in 953 BR. It has since grown to become a loose governing body over all primal casters in [[Antir]], meeting once per decade in [[Catsi Crossing]] during a gathering known as the Eldritch Assembly.
+The Catsi Coven is a collection of [[Witch|Witches]], wisdoms, and other rural elders founded by [[Ninyva O'Niamh]] in 953 BR. It has since grown to become a loose governing body over all primal casters in [[Antir]], meeting once per decade in [[Catsi Crossing]] during a gathering known as the Eldritch Assembly.
 
 # Members
 The majority of influential witches and primal casters in Antir are members of the Coven, though most are not open about this affiliation unless need arises.
 
+The coven is led by a **Triumvirate** of three witches - generally one representing the Wisdoms, one representing the Witches, and one representing the Hags. Attempts have been made by a single faction to gain two seats on the council, but none have been successful.
+
+## Current
+- The current Triumvirate:
+	- [[Siobahn Mac Cuilinn]] is a tan-skinned human woman with big curly hair who speaks for the traditional Wisdoms of the coven.
+	- [[Imogen O'Hara]], a halfling woman with Ram's horns, represents the classical witches.
+	- Old Man Alder is an ancient elven man with skin like gnarled bark. He represents the hags of the coven. He wears a tall brown hat
+- Rafia the Forge Witch is a kholo woman who creates enchanted weapons and tools in Catsi Crossing.
+- [[Isobel Calina]] leads the Catsi Crossing adventurer's guild.
+- Milerith, a catlike Aiuvarin woman, is the owner of the Cat's Cradle magic shop in Catsi Crossing.
+
+## Past
 - [[Ninyva O'Niamh]] (Founder)(Deceased?)
 - [[Wisdom Sawyer]] (Deceased)
 - Wisdom Penelope of Marigold (Deceased)

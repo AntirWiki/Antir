@@ -19,9 +19,9 @@ Elysium is seen as the opposite of the Hells, embodying order, unity, and devoti
 # The Hells
 The Six Hells each follow a general theme based on a mortal emotion, though their Devil residents and infernal locales can be flexible in their interpretations. They are often seen as three pairs of opposites:
 
-- The hells of Ambition (City of Dis) and Sloth (Sewers of Erebus) %%Virtue of Responsibility?%%
-- The hells of Wrath (Pits of Caina) and Cowardice (Wastes of Cocytus) %%Virtue of Justice?%%
-- And the hells of Zealotry (Plains of Avernus) and Betrayal (Cliffs of Nessus)%%Virtue of Trust?%%
+- The hells of Ambition (City of Dis) and Sloth (Sewers of Erebus) %%Virtue of Responsibility%%
+- The hells of Wrath (Pits of Caina) and Cowardice (Wastes of Cocytus) %%Virtue of Justice%%
+- And the hells of Zealotry (Plains of Avernus) and Betrayal (Cliffs of Nessus)%%Virtue of Trust%%
 
 The Hells are seen as the opposite of Elysium, embodying disorder and transactional relationships.
 
@@ -29,6 +29,7 @@ The Hells are seen as the opposite of Elysium, embodying disorder and transactio
 The [[Fae]] realm is the first plane many Antirans think of when they consider Tir na Nog. The realm manifests as a twisted exaggeration of the mortal world. A pine-forested lake may become a vast ocean of sap, a group of green hills an emerald-encrusted mountain range, or a small fissure a great and bottomless ravine.
 
 The feywild is seen as the opposite of the Abyss, embodying dreams and grandeur.
+ - The [[Akashic Record]] is a vast library that is said to contain all mortal knowledge. It is located parallel to [[Foxfire Academy]] in the mortal world.
 
 # The Abyss
 The realm of demons is believed by most mortals to be a great bottomless sea, leading to their name for the realm. This is not technically true - the abyss is an inversion of the mortal world, where all land becomes sea and all sea becomes land. Thus, when most land-bound scholars peer into the Abyss, they see only ocean. Demonic cults that form on the mortal plane often sail into the ocean or descend into deep caves to more easily connect with the great demons on the Abyssal mainland or ocean depths.

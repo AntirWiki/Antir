@@ -79,6 +79,7 @@ Beacon Hill, on the northeast side of the city, is a middle class neighborhood b
 Bingley’s End, on the south side of the city, has many workshops, smithies, and other artisan's workplaces - particularly those that make a lot of noise. Unsurprisingly, this is also where the Adventurers are kept.
 - The [[Zauberei Adventurer’s Guild#Earthwall Guildhall|Earthwall Adventurer's Guild]], a crowded combination of guildhall, tavern, and inn, is located in the south of the city near the markets
 - **Bingley's Emporium** is a gadget shop selling clockwork pieces, tools, instruments, and any number of other strange mechanical works. The gnome woman who runs it - Lumbra Bingley - is not the founder, nor is she related to them; the Bingley name is passed down from owner to owner.
+- **The King's Wand** is a rowdy tavern tucked away next to the Earthwall
 
 ### Schimwood
 The Schimwood neighborhood is wedged between the mountain foothills and the Whitewall, so spends most of the day in shadow. These undesirable conditions make it a haven for criminals and the poorer residents of the city.
