@@ -54,7 +54,7 @@ The main street south of the bridge has the most vibrant market of the city, wit
 The **Triumvirate** lead the Catsi Coven and, by extension, the town.
 - [[Siobahn Mac Cuilinn]] is a tan-skinned human woman with big curly hair who speaks for the traditional Wisdoms of the coven.
 - [[Imogen O'Hara]], a pale halfling woman with ram’s horns, represents the classical witches.
-- Old Man Alder is an ancient elven man with skin like gnarled bark. He represents the hags of the coven.
+- **Old Man Alder** is an ancient elven man with skin like gnarled bark. He represents the hags of the coven.
 
 # Government
 Catsi Crossing is led by the [[Catsi Coven]], who meet in full once per decade in the town to direct the primal casters of Antir. The leaders of the Coven - and thus of the town - are the **Triumvirate**, the three witches who lead the coven.

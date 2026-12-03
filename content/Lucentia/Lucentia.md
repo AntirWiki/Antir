@@ -8,7 +8,6 @@ aliases:
 ---
 > [!infobox]
 > ## The Holy Kingdom of Antir Lucentia
-> ### General Info
 > |  |  |
 > |  ----|  ----|
 > | **Region** | Central/Northern [[Antir]] |

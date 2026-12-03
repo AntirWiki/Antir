@@ -13,7 +13,7 @@ The coven is led by a **Triumvirate** of three witches - generally one represent
 - The current Triumvirate:
 	- [[Siobahn Mac Cuilinn]] is a tan-skinned human woman with big curly hair who speaks for the traditional Wisdoms of the coven.
 	- [[Imogen O'Hara]], a halfling woman with Ram's horns, represents the classical witches.
-	- Old Man Alder is an ancient elven man with skin like gnarled bark. He represents the hags of the coven. He wears a tall brown hat
+	- **Old Man Alder** is an ancient elven man with skin like gnarled bark. He represents the hags of the coven. He wears a tall brown hat
 - Rafia the Forge Witch is a kholo woman who creates enchanted weapons and tools in Catsi Crossing.
 - [[Isobel Calina]] leads the Catsi Crossing adventurer's guild.
 - Milerith, a catlike Aiuvarin woman, is the owner of the Cat's Cradle magic shop in Catsi Crossing.

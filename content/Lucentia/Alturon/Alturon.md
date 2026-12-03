@@ -5,7 +5,6 @@ tags:
 ---
 > [!infobox]
 > ## Alturon
-> ### General Info
 > |  |  |
 > |  ----|  ----|
 > | **Country** | [[Lucentia]] |
