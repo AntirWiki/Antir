@@ -5,7 +5,6 @@ tags:
 ---
 > [!infobox]
 > ## Catsi Crossing
-> ### General Info
 > |  |  |
 > |  ----|  ----|
 > | **Region** | [[Strioc an Athraithe]] |
