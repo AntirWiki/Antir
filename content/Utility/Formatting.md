@@ -1,9 +1,18 @@
----
-tags:
-  - utility
----
+This is your new *vault*.
 
-https://help.obsidian.md/Editing+and+formatting/Callouts
+Make a note of something, [[create a link]], or try [the Importer](obsidian://show-plugin?id=obsidian-importer)!
+
+# Test
+
+## Test 2
+
+### Test 3
+
+#### Test 4
+
+##### Test 5
+
+###### Test 6
 
 >[!danger]
 

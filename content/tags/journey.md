@@ -1,1 +1,0 @@
-The Journey campaign is the second game set in Antir. It will follow a [[Elmhollow Party|group of adventurers]] from the town of [[Elmhollow]] traveling across the continent to confront a terrifying foe.

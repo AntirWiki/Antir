@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Antir",
+    pageTitle: "Fellowship Wiki",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
@@ -16,8 +16,8 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "en-US",
-    baseUrl: "https://antirwiki.github.io/Antir",
-    ignorePatterns: ["Utility", "private", "templates", ".obsidian", "**/Session Plans", "**/Side Quests", "**/Planning"],
+    baseUrl: "https://FOFFGuild.github.io/foff-wiki",
+    ignorePatterns: ["Utility", "private", "templates", ".obsidian"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
@@ -45,7 +45,7 @@ const config: QuartzConfig = {
           gray: "#646464",
           darkgray: "#d4d4d4",
           dark: "#ebebec",
-          secondary: "#7baa8dff",
+          secondary: "rgb(170, 123, 123)",
           tertiary: "#7b97aa",
           highlight: "rgba(143, 159, 169, 0.15)",
           textHighlight: "#b3aa0288",
