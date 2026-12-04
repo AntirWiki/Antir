@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Ognisko
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | Firemaster |

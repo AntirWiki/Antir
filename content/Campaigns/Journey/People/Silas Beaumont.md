@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Silas Beaumont
 > ![[silas.png|300]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Human/[[Elf]] |

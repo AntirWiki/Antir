@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Lady Elena Delafleur
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Elf]] |

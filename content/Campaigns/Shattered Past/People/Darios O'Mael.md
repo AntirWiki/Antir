@@ -7,7 +7,7 @@ tags:
 > [!infobox]
 > ## Darios O'Mael
 > ![[darios.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Aliases** | "The Dragon", "Scalemaster" |

@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Zella Brightflower
 > ![[Zella.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Gnome]] |

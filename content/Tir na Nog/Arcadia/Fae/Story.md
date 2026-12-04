@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## Story
 > ![[Story.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Fae |

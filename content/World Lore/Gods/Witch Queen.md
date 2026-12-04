@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## The Witch Queen
 > ![[Witch Queen.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | The First Witch |

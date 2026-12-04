@@ -6,7 +6,7 @@ aliases:
 ---
 > [!infobox]
 > ## Manaius
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | Northeastern [[Taluvhas]] |

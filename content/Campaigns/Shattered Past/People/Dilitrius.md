@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Dilitrius
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Dragon]] |

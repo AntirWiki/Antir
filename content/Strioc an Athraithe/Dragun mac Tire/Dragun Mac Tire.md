@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Dragún Mac Tíre
 > ![[guildsketch.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | [[Strioc an Athraithe]] |

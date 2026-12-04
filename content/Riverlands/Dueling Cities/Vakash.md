@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Vakash
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | [[Riverlands]] |

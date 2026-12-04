@@ -6,7 +6,7 @@ aliases:
 ---
 > [!infobox]
 > ## Verita
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | Lucent Verita |

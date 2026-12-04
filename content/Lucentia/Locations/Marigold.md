@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Marigold
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Country** | [[Lucentia]] |

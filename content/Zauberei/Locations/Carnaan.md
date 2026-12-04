@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Carnaan
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | Southern [[Zauberei]] |

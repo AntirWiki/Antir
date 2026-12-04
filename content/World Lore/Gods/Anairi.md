@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Anairi
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | The Soldier's God |

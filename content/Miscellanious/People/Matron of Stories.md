@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## The Matron of Stories
 >![[Matron of Stories.png|300]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Fae |

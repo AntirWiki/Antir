@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Ceartas
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |

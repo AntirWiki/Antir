@@ -1,10 +1,11 @@
 ---
 tags:
   - character
+  - shattered-past
 ---
 > [!infobox]
 > ## Brennan Tydell
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]]/[[Elf]] |

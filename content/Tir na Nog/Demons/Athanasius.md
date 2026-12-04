@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Athanasius
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Demon |

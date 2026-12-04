@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## Siobahn Mac Cuilinn
 > ![[Siobhan.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]] |

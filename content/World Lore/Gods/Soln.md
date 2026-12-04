@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Soln
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | The Silent Hunter |

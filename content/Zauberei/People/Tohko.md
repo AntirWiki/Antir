@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Mayor Tohko
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Kitsune]] |

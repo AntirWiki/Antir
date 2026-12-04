@@ -8,7 +8,7 @@ draft: true
 > [!infobox]
 > ## Hawthorne Nightingale
 > ![[Hawthorne.png|300]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Half-[[Elf]] |

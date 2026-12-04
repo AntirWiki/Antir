@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## Rosaline Valentine
 > ![[rosalinecrop.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Elf]] |
@@ -22,7 +22,7 @@ tags:
 > | [[Darios O'Mael]] | Mentor |
 > ---
 > ## Kastenia Valentine
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Elf]] |

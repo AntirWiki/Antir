@@ -10,7 +10,7 @@ aliases:
 > [!infobox]
 > ## Kirturok Stonehoof
 >![[RockFace.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Minotaur]] |

@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Lord Lanstree
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Elf]] |

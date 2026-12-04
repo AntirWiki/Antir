@@ -6,7 +6,7 @@ draft: true
 ---
 > [!infobox]
 > ## Owl Nation
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | [[Titan's Reach]] |

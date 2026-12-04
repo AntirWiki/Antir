@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Raeldan
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |

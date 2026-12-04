@@ -6,7 +6,7 @@ draft: true
 ---
 > [!infobox]
 > ## Father Lament
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Elf]] |

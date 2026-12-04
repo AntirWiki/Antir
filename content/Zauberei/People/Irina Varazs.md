@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## Archmage Irina Varazs
 > ![[Irina.png|200]] <small>https://www.instagram.com/p/C9FlFHlqIDE/</small>
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Orc]] / [[Human]] |

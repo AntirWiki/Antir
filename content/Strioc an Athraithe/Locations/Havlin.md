@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Havlin
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | [[Strioc an Athraithe]] |

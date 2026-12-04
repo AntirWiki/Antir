@@ -7,7 +7,7 @@ tags:
 > [!infobox]
 > ## West Hemlocke
 > ![[Hemlocke.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Elf]] / [[Moondancer]] |

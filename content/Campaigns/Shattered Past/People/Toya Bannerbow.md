@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Toya Bannerbow
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Catfolk |

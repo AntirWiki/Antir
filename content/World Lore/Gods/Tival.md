@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Tival
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |

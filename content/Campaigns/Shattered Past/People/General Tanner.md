@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## General Tanner
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]] |

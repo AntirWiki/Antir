@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Wind Whispers Through Leaves
 > ![[Windy.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Leshy |

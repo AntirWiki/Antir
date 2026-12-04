@@ -11,7 +11,7 @@ aliases:
 > [!infobox]
 > ## Faeleth Nightsong
 > ![[faeleth-cori-fin3.jpg|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Wood [[Elf]] |

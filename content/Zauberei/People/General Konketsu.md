@@ -5,7 +5,7 @@ draft: true
 ---
 > [!infobox]
 > ## General Lie Konketsu
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Moondancer]] |

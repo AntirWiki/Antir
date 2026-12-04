@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## Headmaster Miriam Varazs
 > ![[miriam.png|200]] <small>https://www.darkswordminiatures.com/shop/female-half-orc-scholar/</small>
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Orc]] / [[Human]] |

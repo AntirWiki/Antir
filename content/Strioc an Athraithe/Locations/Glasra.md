@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Glasra
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | Northern [[Strioc an Athraithe]] |

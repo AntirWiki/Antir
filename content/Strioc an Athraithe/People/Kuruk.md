@@ -8,7 +8,7 @@ draft: true
 > [!infobox]
 > ## Kuruk
 > ![[Kuruk.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Fae |

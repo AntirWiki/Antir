@@ -7,7 +7,7 @@ tags:
 > [!infobox]
 > ## Ninyva O'Niamh
 > ![[Nini.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]] |

@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Crab Cove
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Country** | [[Lucentia]] |

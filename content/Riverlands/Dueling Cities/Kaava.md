@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Kaava
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | [[Riverlands]] |

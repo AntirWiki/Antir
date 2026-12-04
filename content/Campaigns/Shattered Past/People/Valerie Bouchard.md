@@ -7,7 +7,7 @@ tags:
 > [!infobox]
 > ## Mx. Valerie Bouchard
 > ![[val.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Aliases** | "Butcher", "The Wolf", "Corsair Molossus" |

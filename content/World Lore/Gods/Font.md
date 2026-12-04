@@ -7,7 +7,7 @@ aliases:
 ---
 > [!infobox]
 > ## The Font (Corrupted)
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | Mother Font |
@@ -29,7 +29,7 @@ aliases:
 > | **Cleric Spells** | ? ? ?|
 > ---
 > ## The Font (Uncorrupted)
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | Mother Font |

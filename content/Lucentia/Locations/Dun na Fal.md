@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Dun na Fal
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Country** | [[Lucentia]] |

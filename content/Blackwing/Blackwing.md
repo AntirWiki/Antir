@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## Blackwing
 > *Si vis pacem, para bellum*
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | Southern [[Antir]] |

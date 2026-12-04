@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Vernia
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Country** | [[Lucentia]] |

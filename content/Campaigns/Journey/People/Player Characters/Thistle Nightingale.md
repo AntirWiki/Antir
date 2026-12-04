@@ -11,7 +11,7 @@ aliases:
 > [!infobox]
 > ## Thistle Nightingale
 > ![[thimble.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]] / [[Elf]]? %%/Fae%% |

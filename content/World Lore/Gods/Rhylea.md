@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Rhylea
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | the Shroud Maiden |

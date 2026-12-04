@@ -11,7 +11,7 @@ aliases:
 > [!infobox]
 > ## Willowbranch Cervine Beaumont
 > ![[Willo.jpg|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]]/[[Elf]] |

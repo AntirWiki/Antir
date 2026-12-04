@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Ocrid
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]]/[[Orc]] |

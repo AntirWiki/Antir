@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## Isobel Calina
 > ![[Isobel.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Elf]] |

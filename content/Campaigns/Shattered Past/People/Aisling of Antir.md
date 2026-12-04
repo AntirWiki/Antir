@@ -6,7 +6,7 @@ tags:
 >[!infobox]
 >## Aisling of Antir
 >  ![[aisling.webp|200]] <small>https://oustomiaworld.fandom.com/wiki/Thevaull_Emberblade</small>
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | The Radiant Queen |

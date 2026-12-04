@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## The Lord of Labyrinths
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | Puzzlemaster |

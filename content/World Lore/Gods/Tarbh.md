@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Tarbh
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |

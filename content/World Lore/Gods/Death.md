@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## Death
 > ![[horse skull.jpg|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | The White Mare |

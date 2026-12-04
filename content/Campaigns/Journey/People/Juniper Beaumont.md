@@ -8,7 +8,7 @@ aliases:
 > [!infobox]
 > ## Juniper Beaumont
 >![[Juniper.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]]/[[Elf]] |

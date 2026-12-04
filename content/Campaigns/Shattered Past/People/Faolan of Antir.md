@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Faolan of Antir
 > ![[Faolan.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]] (Quarter-[[Elf]])|

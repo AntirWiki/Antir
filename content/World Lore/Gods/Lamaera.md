@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Lamaera
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |

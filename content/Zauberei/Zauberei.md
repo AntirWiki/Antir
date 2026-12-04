@@ -8,7 +8,7 @@ tags:
 > [!infobox]
 > ## Zauberei
 > ![[zauberei skyline.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | Northeastern [[Antir]] |

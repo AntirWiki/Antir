@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Name
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | ? |

@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Kyrillos
 > ![[Kyrillos.jpeg|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Draku ([[Lich]])|

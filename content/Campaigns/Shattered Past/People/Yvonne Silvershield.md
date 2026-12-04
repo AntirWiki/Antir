@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Yvonne Silvershield
 > ![[Yvonne.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Dwarf]] |

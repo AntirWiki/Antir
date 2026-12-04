@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Lumina
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | Lucent Lumina, Mother of Mercy |

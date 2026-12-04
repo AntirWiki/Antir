@@ -6,7 +6,7 @@ draft: true
 ---
 > [!infobox]
 > ## High Minister Amelia Bouchard
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Elf]] |

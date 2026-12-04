@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## High General ? Ukhaan
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]] |

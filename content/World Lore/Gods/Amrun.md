@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Amrun
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | Master of Secrets |

@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## Miriam Tydell
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Elf]] |

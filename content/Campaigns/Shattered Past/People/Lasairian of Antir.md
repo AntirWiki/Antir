@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Lasairian of Antir
 >![[Lasairian.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]] (Quarter-[[Elf]])|

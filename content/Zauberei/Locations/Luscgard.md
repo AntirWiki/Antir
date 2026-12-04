@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Luscgard
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Country** | [[Zauberei]] |

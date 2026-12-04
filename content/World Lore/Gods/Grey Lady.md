@@ -5,7 +5,7 @@ tags:
 ---
 > [!infobox]
 > ## The Grey Lady
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Titles** | ? |

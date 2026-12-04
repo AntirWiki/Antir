@@ -11,7 +11,7 @@ aliases:
 > [!infobox]
 > ## Otto Von Geist
 > ![[otto.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]] | %%/Demon |%%

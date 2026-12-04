@@ -4,7 +4,7 @@ tags:
 ---
 > [!infobox]
 > ## Archivaldo
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **TItles** | The Demon King |

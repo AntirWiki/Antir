@@ -8,7 +8,7 @@ draft: true
 > [!infobox]
 > ## Yarrow Nightingale
 > ![[Yarrow.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]]/[[Elf]] |

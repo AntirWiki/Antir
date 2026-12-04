@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Elmhollow
 > ![[elmhollow.png|300]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Region** | [[Strioc an Athraithe]] |

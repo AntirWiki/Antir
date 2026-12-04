@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Sawyer
 > ![[sawyer.jpeg|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Elf]]/[[Human]] |

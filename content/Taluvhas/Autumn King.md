@@ -6,7 +6,7 @@ aliases:
 ---
 > [!infobox]
 > ## The Autumn King
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Aliases** | Lord of Wilted Leaves|

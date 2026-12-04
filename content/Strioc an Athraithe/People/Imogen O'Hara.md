@@ -5,7 +5,7 @@ tags:
 > [!infobox]
 > ## Imogen O'Hara
 >![[Imogen.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Halfling]] |

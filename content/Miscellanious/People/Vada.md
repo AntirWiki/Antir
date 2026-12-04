@@ -6,7 +6,7 @@ aliases:
 ---
 > [!infobox]
 > ## Victoire Anastasia D’Asti
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | Unknown | %%Demon%%
