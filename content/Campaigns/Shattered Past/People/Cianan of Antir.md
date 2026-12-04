@@ -6,7 +6,7 @@ tags:
 > [!infobox]
 > ## Cianan of Antir
 > ![[cianan.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Ancestry** | [[Human]] (Quarter-[[Elf]]) |
