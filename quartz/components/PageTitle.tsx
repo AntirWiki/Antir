@@ -10,7 +10,7 @@ const PageTitle: QuartzComponent = ({ fileData, cfg, displayClass }: QuartzCompo
   const iconPath = joinSegments(baseDir, "static/Logo.png")
   return (
     <h2 class={classNames(displayClass, "page-title")}>
-      <a href={joinSegments(baseDir, "Fellowship-of-Fang-and-Feather")}>
+      <a href={joinSegments(baseDir, "Antir")}>
         <img class="Logo" src={iconPath} alt={title}/>
       </a>
     </h2>
